@@ -115,13 +115,13 @@ Store のページの URL には、本アプリから開いたことを示す目
 
 <h3>4b. Web 版（ブラウザーで使う版）</h3>
 <p>
-Web 版は <a href="https://driveline-weight.g-works-902.workers.dev/">https://driveline-weight.g-works-902.workers.dev/</a> で公開しているページです。
+Web 版は、G-Works の製品紹介サイトの中の <a href="https://gworks-site.g-works-902.workers.dev/products/driveline-weight/web/">https://gworks-site.g-works-902.workers.dev/products/driveline-weight/web/</a> で公開しているページです。
 計算はすべて利用者のブラウザーの中で行い、入力した値・プロファイル・設定を G-Works や第三者のサーバーへ送ることはありません。
 ページには、自分のファイルの読み込み以外の通信を禁止する設定（Content-Security-Policy の <code>connect-src 'none'</code>）を入れています。
 アカウント登録・ログインはなく、アクセス解析のスクリプト・広告・Cookie も使いません。
 </p>
 <ul>
-  <li><strong>保存されるもの</strong>：プロファイルと設定（2. と同じ内容）を、利用者のブラウザーの中の、このページ用の保存領域（localStorage）に保存します。
+  <li><strong>保存されるもの</strong>：プロファイルと設定（2. と同じ内容）を、利用者のブラウザーの中の、このサイト用の保存領域（localStorage）に保存します。
       ページの［削除］でプロファイルを 1 件ずつ消せます。ブラウザーの設定でこのサイトのデータを削除すれば、すべて消えます。
       プライベート ブラウズなど保存できない設定のときは、ページを閉じると入力は消えます。</li>
   <li><strong>ファイル</strong>：「プロファイルをファイルに保存」「PNG 保存」を押したときだけ、ブラウザーが利用者の端末にファイルを保存します。
@@ -133,7 +133,7 @@ Web 版は <a href="https://driveline-weight.g-works-902.workers.dev/">https://d
       この情報は Cloudflare が配信と安全の確保のために処理します（<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare のプライバシーポリシー</a>）。
       G-Works が見られるのは、リクエストの件数などの集計値だけです。</li>
   <li><strong>リンク</strong>：メニューの G-Works のサイト、Windows 版と姉妹アプリの Store ページは、利用者が選んだときだけ新しいタブで開きます。
-      Store のページの URL には、Web 版から開いたことを示す目印 <code>cid=drivelineweightweb</code> が付きます（利用者や端末を特定する情報は含みません）。
+      Store のページの URL には、Web 版から開いたことを示す目印 <code>cid=weightwebcalc</code> が付きます（利用者や端末を特定する情報は含みません）。
       リンク元のページの情報（リファラー）は送らない設定にしています。</li>
 </ul>
 
@@ -239,13 +239,13 @@ its own policy (for the Microsoft Store, the <a href="https://privacy.microsoft.
 
 <h3>4b. Web version (runs in your browser)</h3>
 <p>
-The web version is the page published at <a href="https://driveline-weight.g-works-902.workers.dev/">https://driveline-weight.g-works-902.workers.dev/</a>.
+The web version is a page on the G-Works product site, at <a href="https://gworks-site.g-works-902.workers.dev/products/driveline-weight/web/">https://gworks-site.g-works-902.workers.dev/products/driveline-weight/web/</a>.
 Everything is calculated inside your browser, and your inputs, profiles and settings are never sent to G-Works or to any third-party server.
 The page carries a setting that forbids any connection other than loading its own files (Content-Security-Policy <code>connect-src 'none'</code>).
 There is no account or sign-in, and the page uses no analytics scripts, no advertising and no cookies.
 </p>
 <ul>
-  <li><strong>What is stored</strong>: profiles and settings (the same items as in section 2) are kept in your browser's storage for this page (localStorage).
+  <li><strong>What is stored</strong>: profiles and settings (the same items as in section 2) are kept in your browser's storage for this site (localStorage).
       The Delete button on the page removes one profile at a time, and clearing this site's data in your browser settings removes everything.
       Where the browser cannot store data (private browsing, for example), your input is gone when you close the page.</li>
   <li><strong>Files</strong>: only when you press Save profiles to a file or Save PNG does the browser save a file on your device.
@@ -258,7 +258,7 @@ There is no account or sign-in, and the page uses no analytics scripts, no adver
       Cloudflare processes this data to deliver the page and keep the service secure (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>).
       G-Works can see only aggregate figures such as the number of requests.</li>
   <li><strong>Links</strong>: the G-Works website and the Store pages of the Windows app and the sister apps open in a new tab only when you choose them from the menu.
-      The Store links carry the marker <code>cid=drivelineweightweb</code>, which shows that the visit came from the web version and contains nothing that identifies you or your device.
+      The Store links carry the marker <code>cid=weightwebcalc</code>, which shows that the visit came from the web version and contains nothing that identifies you or your device.
       The page is set not to send the referring page (referrer).</li>
 </ul>
 
