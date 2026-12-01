@@ -45,7 +45,7 @@
 <header>
   <div class="inner">
     <h1>Driveline Weight &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-11-25</div>
+    <div class="sub">最終更新 / Last updated: 2026-12-01</div>
   </div>
 </header>
 
@@ -58,6 +58,7 @@
 <p>
 Driveline Weight（以下「本アプリ」）は、G-Works が提供する Windows デスクトップ アプリケーションです。
 積載後の軸重・車両総重量・牽引時の重量を計算します。
+同じ計算をブラウザーで使える Web 版もあります（Web 版に固有の扱いは 4b. にまとめています）。
 本ポリシーは、本アプリが利用者の情報をどのように扱うかを説明します。
 </p>
 
@@ -65,6 +66,7 @@ Driveline Weight（以下「本アプリ」）は、G-Works が提供する Wind
 <strong>本アプリは利用者の情報を収集・送信しません。</strong>
 本アプリ自身がインターネット通信を行うことはなく、外部のサーバーへ接続することもありません。
 メニューから G-Works のサイトや姉妹アプリの Store ページを選んだときだけ、Windows がブラウザーや Store アプリでそのページを開きます（4. を参照）。
+Web 版も、入力したデータをブラウザーの外へ送りません（4b. を参照）。
 </div>
 
 <h3>1. 収集する情報</h3>
@@ -111,8 +113,32 @@ Store のページの URL には、本アプリから開いたことを示す目
 それぞれのサイト（Microsoft Store は <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>）に従います。
 </p>
 
+<h3>4b. Web 版（ブラウザーで使う版）</h3>
+<p>
+Web 版は <a href="https://driveline-weight.g-works-902.workers.dev/">https://driveline-weight.g-works-902.workers.dev/</a> で公開しているページです。
+計算はすべて利用者のブラウザーの中で行い、入力した値・プロファイル・設定を G-Works や第三者のサーバーへ送ることはありません。
+ページには、自分のファイルの読み込み以外の通信を禁止する設定（Content-Security-Policy の <code>connect-src 'none'</code>）を入れています。
+アカウント登録・ログインはなく、アクセス解析のスクリプト・広告・Cookie も使いません。
+</p>
+<ul>
+  <li><strong>保存されるもの</strong>：プロファイルと設定（2. と同じ内容）を、利用者のブラウザーの中の、このページ用の保存領域（localStorage）に保存します。
+      ページの［削除］でプロファイルを 1 件ずつ消せます。ブラウザーの設定でこのサイトのデータを削除すれば、すべて消えます。
+      プライベート ブラウズなど保存できない設定のときは、ページを閉じると入力は消えます。</li>
+  <li><strong>ファイル</strong>：「プロファイルをファイルに保存」「PNG 保存」を押したときだけ、ブラウザーが利用者の端末にファイルを保存します。
+      「プロファイルをファイルから読み込む」で選んだファイルは、ブラウザーの中で読むだけで、送信しません。</li>
+  <li><strong>クリップボード</strong>：［テキストをコピー］［CSV をコピー］を押したときだけ、結果の文字をクリップボードに入れます。</li>
+  <li><strong>読み取るもの</strong>：表示を合わせるために、ブラウザーの表示言語とダーク／ライトの設定を読み取ります。保存するのは利用者が選んだ表示言語だけで、送信しません。</li>
+  <li><strong>ページの配信</strong>：ページのファイル（HTML・CSS・JavaScript・画像）は Cloudflare, Inc. のサービスから配信しています。
+      ページを開くとき、どの Web サイトでも同じように、ブラウザーは IP アドレスやブラウザーの種類などの通信情報を配信元へ送ります。
+      この情報は Cloudflare が配信と安全の確保のために処理します（<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare のプライバシーポリシー</a>）。
+      G-Works が見られるのは、リクエストの件数などの集計値だけです。</li>
+  <li><strong>リンク</strong>：メニューの G-Works のサイト、Windows 版と姉妹アプリの Store ページは、利用者が選んだときだけ新しいタブで開きます。
+      Store のページの URL には、Web 版から開いたことを示す目印 <code>cid=drivelineweightweb</code> が付きます（利用者や端末を特定する情報は含みません）。
+      リンク元のページの情報（リファラー）は送らない設定にしています。</li>
+</ul>
+
 <h3>5. 第三者への提供</h3>
-<p>提供する情報がないため、第三者への提供もありません（4. のページを開いたときに、開いた先のサイトが受け取る通常の通信情報を除きます）。</p>
+<p>提供する情報がないため、第三者への提供もありません（4. のページを開いたときに開いた先のサイトが受け取る通常の通信情報と、4b. のページの配信に伴う通信情報を除きます）。</p>
 
 <h3>6. データの保存期間と削除</h3>
 <p>
@@ -120,6 +146,7 @@ Store のページの URL には、本アプリから開いたことを示す目
 アプリの［削除］ボタンでプロファイルを 1 件ずつ消せます。
 <code>%APPDATA%\GWorks\DrivelineWeight\</code> フォルダーを削除すれば、すべてのプロファイルと設定が消えます。
 利用者が保存した PNG ファイルは、アプリをアンインストールしても残ります。
+Web 版のプロファイルと設定は、利用者が削除するかブラウザーのこのサイトのデータを消すまで、そのブラウザーに残ります（4b. を参照）。
 </p>
 
 <h3>7. セキュリティ</h3>
@@ -151,6 +178,7 @@ Store のページの URL には、本アプリから開いたことを示す目
 <p>
 Driveline Weight ("the App") is a Windows desktop application published by G-Works.
 It calculates axle loads, gross weight and towing weights for a loaded vehicle.
+The same calculator is also available as a web version that runs in your browser (what is specific to it is in section 4b).
 This policy explains how the App handles your information.
 </p>
 
@@ -159,6 +187,7 @@ This policy explains how the App handles your information.
 The App itself makes no network connections and never contacts an external server.
 Only when you choose the G-Works website or a sister app's Store page from the menu does Windows open that page
 in your browser or the Store app (see section 4).
+The web version does not send what you enter out of your browser either (see section 4b).
 </div>
 
 <h3>1. Information we collect</h3>
@@ -208,16 +237,42 @@ The App never sends your inputs, profiles or device information. The site you op
 its own policy (for the Microsoft Store, the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>).
 </p>
 
+<h3>4b. Web version (runs in your browser)</h3>
+<p>
+The web version is the page published at <a href="https://driveline-weight.g-works-902.workers.dev/">https://driveline-weight.g-works-902.workers.dev/</a>.
+Everything is calculated inside your browser, and your inputs, profiles and settings are never sent to G-Works or to any third-party server.
+The page carries a setting that forbids any connection other than loading its own files (Content-Security-Policy <code>connect-src 'none'</code>).
+There is no account or sign-in, and the page uses no analytics scripts, no advertising and no cookies.
+</p>
+<ul>
+  <li><strong>What is stored</strong>: profiles and settings (the same items as in section 2) are kept in your browser's storage for this page (localStorage).
+      The Delete button on the page removes one profile at a time, and clearing this site's data in your browser settings removes everything.
+      Where the browser cannot store data (private browsing, for example), your input is gone when you close the page.</li>
+  <li><strong>Files</strong>: only when you press Save profiles to a file or Save PNG does the browser save a file on your device.
+      A file you pick with Load profiles from a file is read inside the browser and is not transmitted.</li>
+  <li><strong>The clipboard</strong>: only when you press Copy text or Copy CSV.</li>
+  <li><strong>What is read</strong>: your browser's display language and its dark or light setting, to choose how the page looks.
+      Only the language you select is stored, and nothing is transmitted.</li>
+  <li><strong>How the page is delivered</strong>: the page's files (HTML, CSS, JavaScript and images) are served by Cloudflare, Inc.
+      As with any website, opening the page makes your browser send connection data such as your IP address and browser type to the host.
+      Cloudflare processes this data to deliver the page and keep the service secure (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>).
+      G-Works can see only aggregate figures such as the number of requests.</li>
+  <li><strong>Links</strong>: the G-Works website and the Store pages of the Windows app and the sister apps open in a new tab only when you choose them from the menu.
+      The Store links carry the marker <code>cid=drivelineweightweb</code>, which shows that the visit came from the web version and contains nothing that identifies you or your device.
+      The page is set not to send the referring page (referrer).</li>
+</ul>
+
 <h3>5. Sharing with third parties</h3>
 <p>There is no information to share, so nothing is shared (apart from the ordinary connection data a site receives
-when you open one of the pages in section 4).</p>
+when you open one of the pages in section 4, and the connection data involved in delivering the page in section 4b).</p>
 
 <h3>6. Data retention and deletion</h3>
 <p>
 Profiles and settings remain on your device until you delete them. The Delete button in
 the App removes one profile at a time. Removing the <code>%APPDATA%\GWorks\DrivelineWeight\</code>
 folder deletes all profiles and settings. PNG files you saved remain after the App
-is uninstalled.
+is uninstalled. Profiles and settings of the web version stay in that browser until you delete them or clear
+this site's data (see section 4b).
 </p>
 
 <h3>7. Security</h3>
